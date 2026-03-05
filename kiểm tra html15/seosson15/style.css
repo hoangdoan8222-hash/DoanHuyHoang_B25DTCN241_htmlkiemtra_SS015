@@ -1,0 +1,24 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial;
+}
+
+form{
+    border:1px solid black;
+    padding:20px;
+    width:300px;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    margin-bottom:15px;
+}
+
+button{
+    padding:8px 15px;
+}
